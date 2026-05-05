@@ -1,3 +1,6 @@
+USE SqlAssessmentDB;
+GO
+
 DROP TABLE IF EXISTS Employees;
 DROP TABLE IF EXISTS Departments;
 
